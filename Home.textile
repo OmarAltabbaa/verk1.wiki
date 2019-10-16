@@ -1,0 +1,30 @@
+ <h1> 3D design Arduino 
+<h3>1. Tilgang og notkun hönnunar kenna okkur hvernig á að búa til arduino kassa eða lok.
+2. Atriði og vandamál sem þarf að leysa:</h3><ul>
+   <li>  Erfiðleikar eru nákvæmni mælinga og nákvæmur og viðkvæmur háttur á að vinna að því að búa til hönnunina á réttan .
+   <li>  Það tekur tíma að fræðast um verkfærin og hvernig þau vinna.</ul>
+<h3> 3. mælingum í Tinkercad:</h3><ul>
+<li>Lengd kassans er 88 mm.
+<li>Breidd kassa 72 mm.
+<li>Kassahæð 19 mm.
+<li>Breidd cover 72mm.
+<li>Lengd cover 88 mm.
+<li>Cover hæð 3 mm.</ul>
+<h3>Verkferlið:
+<li> fyrsti softbox Það var aðlagað samkvæmt mælingunum.
+<li> annað lok Venjulegur kassi Það var aðlagað samkvæmt mælingunum.</ul>
+<h3>4.Tengill Tinkercad:</h3>
+[Tinkercad]("Tinkercad 3d":https://www.tinkercad.com/things/8OjHH9Eq0o7-glorious-blad/edit?sharecode=dEdKKtymRkb1vPf8I-MD-e-DA9i4p5v8NSLeHWwgONs)
+<h3>5.Ljósmynd af 3D:</h3><ul>
+[mynd]!https://github.com/OmarAltabbaa/verk1/blob/master/3d%20design.png(mynd)!
+
+
+
+
+
+
+
+
+
+
+
